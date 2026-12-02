@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17132C">
+  <meta name="description" content="Prionty Crypto — track live crypto prices, manage a demo portfolio, and explore the market.">
+  <title>Prionty Crypto — The market, in focus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <span class="live-pulse" aria-hidden="true"></span>
+    <span>THE MARKET NEVER SLEEPS.</span>
+    <a href="#markets">Stay ahead of it <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" data-page="home" aria-label="Prionty Crypto home">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true"><path d="M10 35V9h14a8 8 0 0 1 0 16H10" fill="none" stroke="#A78BFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><path d="m24 25 10 10" fill="none" stroke="#8B5CF6" stroke-width="4" stroke-linecap="round"></path><circle cx="34" cy="10" r="3" fill="#D8CCFF"></circle></svg>
+        <span class="brand-wordmark">Prionty <b>Crypto</b></span>
+      </a>
+      <button class="menu-toggle icon-button" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a href="#markets">Markets</a>
+        <a href="#about">Discover</a>
+        <a href="#features">Why Prionty</a>
+        <a href="#contact">Resources</a>
+        <a class="nav-auth-link" id="mobileSignInLink" href="?page=login" data-page="login">Sign in</a>
+        <a class="nav-auth-link" id="mobileSignUpLink" href="?page=signup" data-page="signup">Create account</a>
+        <a class="nav-auth-link hidden" id="mobileDashboardLink" href="?page=dashboard" data-page="dashboard">My dashboard</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Toggle color theme">
+          <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+        </button>
+        <button class="button button-small button-outline account-button" id="accountButton" type="button" data-page="login">Sign in</button>
+        <button class="button button-small button-primary signup-button" id="signupButton" type="button" data-page="signup">Create account</button>
+        <a class="button button-small button-outline" href="#markets">Explore markets <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="publicPage">
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> PRIONTY CRYPTO · A CLEARER VIEW</div>
+        <h1>Make sense of<br>the <span>moving market.</span></h1>
+        <p>Real-time prices, thoughtful insights, and the tools to move with confidence. Everything crypto, in one considered place.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#markets">Explore the market <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about">Get to know crypto <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars" aria-hidden="true"><span>A</span><span>M</span><span>J</span><span>+</span></div>
+          <p>Clarity for your next move.<br><strong>Built for curious minds.</strong></p>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract illustration of a rising market chart">
+        <div class="visual-glow"></div>
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="visual-grid"></div>
+        <div class="visual-label label-top"><span class="tiny-dot"></span> MARKET MOMENTUM <b>LIVE</b></div>
+        <div class="floating-coin coin-bitcoin"><span class="coin-symbol">₿</span><span class="coin-caption">BITCOIN</span></div>
+        <div class="floating-coin coin-ethereum"><span class="eth-symbol">◆</span></div>
+        <div class="chart-illustration">
+          <span class="chart-y y-one">70k</span><span class="chart-y y-two">65k</span><span class="chart-y y-three">60k</span>
+          <svg viewBox="0 0 580 280" preserveAspectRatio="none" role="img" aria-label="Decorative rising line chart">
+            <defs>
+              <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#A78BFA" stop-opacity=".3"></stop><stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"></stop></linearGradient>
+              <filter id="lineGlow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="5" result="blur"></feGaussianBlur><feMerge><feMergeNode in="blur"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+            </defs>
+            <path class="chart-area" d="M0 232 C42 218 49 194 83 200 S130 222 162 178 S218 194 251 154 S305 168 337 126 S389 138 418 103 S469 120 494 77 S543 87 580 32 V280 H0Z"></path>
+            <path class="chart-line" d="M0 232 C42 218 49 194 83 200 S130 222 162 178 S218 194 251 154 S305 168 337 126 S389 138 418 103 S469 120 494 77 S543 87 580 32"></path>
+            <circle class="chart-end" cx="580" cy="32" r="6"></circle>
+          </svg>
+          <span class="chart-x x-one">09:00</span><span class="chart-x x-two">12:00</span><span class="chart-x x-three">15:00</span><span class="chart-x x-four">18:00</span>
+        </div>
+        <div class="visual-label label-bottom"><span>BUILT FOR THE LONG VIEW</span><span class="label-arrow">↗</span></div>
+        <div class="visual-index">01 <span>/</span> 04</div>
+      </div>
+      <div class="hero-bottom">
+        <span>YOUR MARKET COMPASS</span>
+        <div class="scroll-line"></div>
+        <span>SCROLL TO EXPLORE</span>
+        <span class="hero-bottom-right">01 — MARKET OVERVIEW</span>
+      </div>
+    </section>
+
+    <section class="market-ribbon" aria-label="Live market summary">
+      <div class="container ribbon-inner">
+        <div class="ribbon-intro"><span class="live-pulse" aria-hidden="true"></span><span>MARKET PULSE</span></div>
+        <div class="ribbon-items" id="marketRibbon">
+          <div class="ribbon-skeleton">Connecting to live market data…</div>
+        </div>
+        <span class="ribbon-source">LIVE DATA · COINGECKO</span>
+      </div>
+    </section>
+
+    <section class="market-section section-space" id="markets">
+      <div class="container">
+        <div class="section-heading market-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> THE NUMBERS, WITHOUT THE NOISE</div>
+            <h2>Market, <span>meet clarity.</span></h2>
+          </div>
+          <div class="market-heading-right">
+            <div class="data-status" id="dataStatus" role="status" aria-live="polite"><span class="status-dot"></span><span>Connecting to CoinGecko…</span></div>
+            <button class="icon-button refresh-button" id="refreshButton" type="button" aria-label="Refresh market data" title="Refresh market data">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"></path><path d="M5.6 9a7 7 0 0 1 11.7-2L20 12M4 12l2.7 5a7 7 0 0 0 11.7-2"></path></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="market-layout">
+          <div class="market-main">
+            <div class="market-toolbar">
+              <div class="market-tabs" role="tablist" aria-label="Market list filter">
+                <button class="market-tab active" type="button" role="tab" aria-selected="true" data-filter="all">All assets</button>
+                <button class="market-tab" type="button" role="tab" aria-selected="false" data-filter="gainers">Top gainers</button>
+                <button class="market-tab" type="button" role="tab" aria-selected="false" data-filter="losers">Top losers</button>
+              </div>
+              <label class="search-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+                <input id="coinSearch" type="search" placeholder="Search assets" aria-label="Search cryptocurrency assets">
+                <kbd>/</kbd>
+              </label>
+            </div>
+            <div class="table-wrap">
+              <table class="market-table">
+                <thead><tr><th scope="col"># <span class="sort-mark">↕</span></th><th scope="col">Asset</th><th scope="col" class="numeric">Price</th><th scope="col" class="numeric">24h change</th><th scope="col" class="numeric volume-heading">Market cap</th><th scope="col" class="chart-heading">Last 7 days</th></tr></thead>
+                <tbody id="marketTableBody">
+                  <tr><td colspan="6"><div class="table-message"><span class="loader"></span>Loading real-time market data…</div></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-disclaimer">Prices and market data are provided by <a href="https://www.coingecko.com/" target="_blank" rel="noopener noreferrer">CoinGecko</a>. Data may be delayed.</p>
+          </div>
+
+          <aside class="converter-card" aria-labelledby="converterTitle">
+            <div class="converter-topline"><span class="converter-icon" aria-hidden="true">↔</span><span>QUICK CONVERT</span></div>
+            <h3 id="converterTitle">A little math.<br><span>A lot more clarity.</span></h3>
+            <p class="converter-description">Estimate the value of one asset in another, using live market prices.</p>
+            <label class="field-label" for="convertAmount">You send</label>
+            <div class="convert-field">
+              <input id="convertAmount" type="number" min="0" step="any" value="1" inputmode="decimal" aria-label="Amount to convert">
+              <select id="fromAsset" aria-label="Convert from asset"><option value="bitcoin">BTC</option></select>
+            </div>
+            <button class="swap-button" id="swapAssets" type="button" aria-label="Swap conversion assets">↓↑</button>
+            <label class="field-label" for="toAsset">You receive</label>
+            <div class="convert-field output-field">
+              <output id="convertResult" for="convertAmount fromAsset toAsset">—</output>
+              <select id="toAsset" aria-label="Convert to asset"><option value="ethereum">ETH</option></select>
+            </div>
+            <div class="conversion-note" id="conversionNote">Waiting for live prices…</div>
+            <div class="converter-divider"></div>
+            <p class="converter-footnote"><span aria-hidden="true">ⓘ</span> For informational purposes only. This is not a trade quote.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-space" id="about">
+      <div class="container about-grid">
+        <div class="about-art" aria-hidden="true">
+          <div class="about-art-glow"></div>
+          <div class="about-art-ring ring-a"></div><div class="about-art-ring ring-b"></div>
+          <div class="about-coin"><span>₿</span></div>
+          <span class="art-caption caption-a">A NEW KIND OF ASSET</span>
+          <span class="art-caption caption-b">DECENTRALIZED BY DESIGN</span>
+          <span class="art-coordinate">40° 43' 12.8" N<br>73° 59' 04.1" W</span>
+        </div>
+        <div class="about-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> START WITH THE BASICS</div>
+          <h2>Money is changing.<br><span>Here's the short version.</span></h2>
+          <p class="about-lead">Cryptocurrency is digital money built to move over the internet—often without a bank or central authority in the middle.</p>
+          <p>It runs on networks called blockchains: shared records that make transactions visible and difficult to alter. Bitcoin and Ethereum are the best-known examples, each with a different purpose and community.</p>
+          <a class="button button-outline about-button" href="https://www.coinbase.com/learn/crypto-basics/what-is-cryptocurrency" target="_blank" rel="noopener noreferrer">Explore the fundamentals <span aria-hidden="true">↗</span></a>
+          <span class="about-footnote">A STARTING POINT, NOT FINANCIAL ADVICE.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section section-space" id="features">
+      <div class="container">
+        <div class="section-heading features-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> LESS GUESSWORK. MORE GOOD QUESTIONS.</div>
+            <h2>Tools for a <span>clearer perspective.</span></h2>
+          </div>
+          <p>Markets move fast. Your understanding doesn't have to lag behind.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-number">01 / TRACK</span>
+            <div class="feature-visual visual-track" aria-hidden="true"><span class="feature-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="feature-orbit"></span><span class="feature-visual-mark">↗</span></div>
+            <h3>See the whole picture.</h3>
+            <p>Follow prices, market caps, and daily moves with live data from across the crypto market.</p>
+            <a href="#markets" aria-label="Explore live market data">Explore markets <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">02 / UNDERSTAND</span>
+            <div class="feature-visual visual-learn" aria-hidden="true"><div class="learn-card"><span>BLOCKCHAIN / 101</span><i></i><i></i><i></i><b>Ideas, made approachable.</b></div><span class="learn-spark">✳</span></div>
+            <h3>Learn at your own pace.</h3>
+            <p>Start with the fundamentals, build your vocabulary, and ask better questions along the way.</p>
+            <a href="#about" aria-label="Read cryptocurrency fundamentals">Start with the basics <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">03 / COMPARE</span>
+            <div class="feature-visual visual-convert" aria-hidden="true"><div class="mini-asset"><b>₿</b><span>BTC</span></div><span class="mini-swap">↔</span><div class="mini-asset mini-eth"><b>◆</b><span>ETH</span></div><div class="mini-value"></div></div>
+            <h3>Compare without the math.</h3>
+            <p>Quickly estimate how assets measure up against each other at current market rates.</p>
+            <a href="#markets">Try the converter <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section" id="contact">
+      <div class="container closing-inner">
+        <div class="closing-mark" aria-hidden="true"><span>✳</span></div>
+        <div class="closing-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> TAKE THE FIRST STEP</div>
+          <h2>Curiosity is a<br><span>pretty good strategy.</span></h2>
+          <p>Start with what you know. Follow what interests you. The rest can come later.</p>
+          <a class="button button-primary" href="#markets">Take a look around <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="closing-aside"><span>NO HYPE.</span><span>JUST A BETTER</span><strong>STARTING POINT.</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <main class="app-view hidden" id="authPage" aria-labelledby="authTitle">
+    <div class="auth-shell container">
+      <aside class="auth-aside">
+        <a class="brand auth-brand" href="#" data-page="home" aria-label="Prionty Crypto home"><svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true"><path d="M10 35V9h14a8 8 0 0 1 0 16H10" fill="none" stroke="#A78BFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><path d="m24 25 10 10" fill="none" stroke="#8B5CF6" stroke-width="4" stroke-linecap="round"></path><circle cx="34" cy="10" r="3" fill="#D8CCFF"></circle></svg><span class="brand-wordmark">Prionty <b>Crypto</b></span></a>
+        <div class="auth-aside-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR MARKET, YOUR WAY</div>
+          <h1>Find your<br><span>next perspective.</span></h1>
+          <p>Save the assets you follow, keep an eye on the numbers that matter, and build your own view of the market.</p>
+        </div>
+        <div class="auth-art" aria-hidden="true"><div class="auth-art-ring"></div><div class="auth-art-ring ring-small"></div><span>✳</span><i class="auth-art-spark spark-one"></i><i class="auth-art-spark spark-two"></i></div>
+        <div class="auth-aside-foot"><span>PRIVATE BY DESIGN</span><span>01 / PRIONTY CRYPTO</span></div>
+      </aside>
+      <section class="auth-card" aria-live="polite">
+        <button class="auth-back" type="button" data-page="home">← <span>Back to Prionty Crypto</span></button>
+        <div class="auth-card-heading">
+          <div class="eyebrow"><span class="eyebrow-line"></span> <span id="authEyebrow">WELCOME BACK</span></div>
+          <h2 id="authTitle">Good to see you.</h2>
+          <p id="authSubtitle">Sign in to pick up where you left off.</p>
+        </div>
+        <form id="authForm" novalidate>
+          <div id="authFields"></div>
+          <button class="button button-primary auth-submit" id="authSubmit" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="auth-message" id="authMessage" role="status" aria-live="polite"></p>
+        <div class="auth-switch" id="authSwitch"></div>
+        <div class="local-demo-notice"><span aria-hidden="true">✦</span><p><strong>Browser demo only.</strong> Accounts and portfolio data stay in this browser. Do not use a real or reused password. There is no server-side authentication or email delivery.</p></div>
+      </section>
+    </div>
+  </main>
+
+  <main class="app-view dashboard-page hidden" id="dashboardPage" aria-labelledby="dashboardTitle">
+    <div class="container dashboard-wrap">
+      <div class="dashboard-topbar">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR PRIVATE MARKET DESK</div>
+          <h1 id="dashboardTitle">Prionty Crypto dashboard<span>.</span></h1>
+        </div>
+        <div class="dashboard-user">
+          <div class="user-avatar" id="userAvatar">A</div>
+          <div class="user-greeting"><strong id="userDisplayName">Prionty Crypto member</strong><span>Personal workspace</span></div>
+          <button class="icon-button dashboard-logout" id="dashboardLogout" type="button" aria-label="Sign out" title="Sign out">↗</button>
+        </div>
+      </div>
+      <div class="dashboard-layout">
+        <nav class="dashboard-nav" aria-label="Dashboard sections">
+          <span class="dashboard-nav-label">WORKSPACE</span>
+          <button class="dashboard-nav-item active" type="button" data-dashboard-tab="overview"><span>◫</span> Overview</button>
+          <button class="dashboard-nav-item" type="button" data-dashboard-tab="portfolio"><span>◈</span> Portfolio</button>
+          <button class="dashboard-nav-item" type="button" data-dashboard-tab="watchlist"><span>☆</span> Watchlist <b id="watchlistCount">0</b></button>
+          <button class="dashboard-nav-item" type="button" data-dashboard-tab="alerts"><span>♧</span> Price alerts <b id="alertCount">0</b></button>
+          <button class="dashboard-nav-item" type="button" data-dashboard-tab="activity"><span>↕</span> Activity</button>
+          <span class="dashboard-nav-label dashboard-nav-bottom">PREFERENCES</span>
+          <button class="dashboard-nav-item" type="button" data-dashboard-tab="settings"><span>⚙</span> Account settings</button>
+          <div class="demo-side-note"><span class="live-pulse"></span> LOCAL DEMO WORKSPACE</div>
+        </nav>
+        <div class="dashboard-content">
+          <section class="dashboard-panel" data-dashboard-panel="overview">
+            <div class="dashboard-welcome"><div><span class="dashboard-kicker">A LITTLE MORE YOU, IN THE LOOP</span><h2>Welcome back, <span id="welcomeName">friend</span>.</h2><p>Your demo portfolio and watchlist are ready whenever you are.</p></div><button class="button button-primary" type="button" data-dashboard-tab-link="portfolio">Manage portfolio <span aria-hidden="true">↗</span></button></div>
+            <div class="dashboard-stats">
+              <article class="dashboard-stat"><span>PORTFOLIO VALUE</span><strong id="portfolioValue">$0.00</strong><small id="portfolioChange">Based on current CoinGecko prices</small><i>◈</i></article>
+              <article class="dashboard-stat"><span>ASSETS HELD</span><strong id="assetCount">0</strong><small>Across your demo portfolio</small><i>⌘</i></article>
+              <article class="dashboard-stat"><span>WATCHLIST</span><strong id="overviewWatchCount">0</strong><small>Assets you’re keeping an eye on</small><i>☆</i></article>
+            </div>
+            <div class="dashboard-grid">
+              <section class="dashboard-card">
+                <div class="dashboard-card-heading"><div><span class="dashboard-kicker">YOUR POSITIONS</span><h3>Portfolio snapshot</h3></div><button class="plain-link" type="button" data-dashboard-tab-link="portfolio">View portfolio ↗</button></div>
+                <div id="overviewHoldings" class="dashboard-table-host"></div>
+              </section>
+              <section class="dashboard-card">
+                <div class="dashboard-card-heading"><div><span class="dashboard-kicker">IN YOUR ORBIT</span><h3>Watchlist</h3></div><button class="plain-link" type="button" data-dashboard-tab-link="watchlist">View all ↗</button></div>
+                <div id="overviewWatchlist" class="watchlist-preview"></div>
+              </section>
+            </div>
+            <div class="dashboard-card recent-card">
+              <div class="dashboard-card-heading"><div><span class="dashboard-kicker">RECENT MOVES</span><h3>Latest activity</h3></div><button class="plain-link" type="button" data-dashboard-tab-link="activity">Transaction history ↗</button></div>
+              <div id="overviewActivity" class="dashboard-table-host"></div>
+            </div>
+          </section>
+
+          <section class="dashboard-panel hidden" data-dashboard-panel="portfolio">
+            <div class="dashboard-page-heading"><div><span class="dashboard-kicker">DEMO TRACKER · USD</span><h2>Your portfolio</h2><p>Keep a simple record of positions and trade estimates. No transactions are sent to a wallet or exchange.</p></div></div>
+            <section class="dashboard-card transaction-entry">
+              <div class="dashboard-card-heading"><div><span class="dashboard-kicker">ADD A POSITION</span><h3>Record a demo transaction</h3></div></div>
+              <form class="dashboard-form transaction-form" id="transactionForm">
+                <label>Action<select id="transactionType"><option value="buy">Buy</option><option value="sell">Sell</option></select></label>
+                <label>Asset<select id="transactionCoin" required><option value="">Waiting for market data…</option></select></label>
+                <label>Quantity<input id="transactionQuantity" type="number" step="any" min="0.00000001" placeholder="0.00" required></label>
+                <label>Price per coin (USD)<input id="transactionPrice" type="number" step="any" min="0.00000001" placeholder="Use live price" required></label>
+                <button class="button button-primary" type="submit">Add transaction <span aria-hidden="true">＋</span></button>
+              </form>
+              <p class="form-help">Demo-only record keeping. Nothing here connects to a wallet or makes a purchase.</p>
+            </section>
+            <section class="dashboard-card"><div class="dashboard-card-heading"><div><span class="dashboard-kicker">LIVE ESTIMATES</span><h3>Your holdings</h3></div><strong class="card-total" id="portfolioTotal">$0.00</strong></div><div id="portfolioTable" class="dashboard-table-host"></div></section>
+          </section>
+
+          <section class="dashboard-panel hidden" data-dashboard-panel="watchlist">
+            <div class="dashboard-page-heading"><div><span class="dashboard-kicker">KEEP YOUR EYE ON IT</span><h2>Your watchlist</h2><p>Favorite assets from the live market table or remove them here.</p></div><a class="button button-outline" href="#markets" data-page="home">Browse markets <span aria-hidden="true">↗</span></a></div>
+            <section class="dashboard-card"><div class="dashboard-card-heading"><div><span class="dashboard-kicker">SAVED ASSETS</span><h3>Following</h3></div></div><div id="watchlistTable" class="dashboard-table-host"></div></section>
+          </section>
+
+          <section class="dashboard-panel hidden" data-dashboard-panel="alerts">
+            <div class="dashboard-page-heading"><div><span class="dashboard-kicker">A NUDGE, WHEN IT MATTERS</span><h2>Price alerts</h2><p>Set a target and Prionty Crypto will check it against fetched market prices.</p></div></div>
+            <section class="dashboard-card">
+              <div class="dashboard-card-heading"><div><span class="dashboard-kicker">CREATE A RULE</span><h3>New price alert</h3></div></div>
+              <form class="dashboard-form alert-form" id="alertForm">
+                <label>Asset<select id="alertCoin" required><option value="">Waiting for market data…</option></select></label>
+                <label>When price is<select id="alertCondition"><option value="above">At or above</option><option value="below">At or below</option></select></label>
+                <label>Target price (USD)<input id="alertTarget" type="number" step="any" min="0.00000001" placeholder="e.g. 75000" required></label>
+                <button class="button button-primary" type="submit">Create alert <span aria-hidden="true">＋</span></button>
+              </form>
+              <div class="notification-controls"><p>Alerts run while this page is open and market data is refreshing.</p><button class="plain-link" id="notificationPermission" type="button">Enable browser notifications</button></div>
+            </section>
+            <section class="dashboard-card"><div class="dashboard-card-heading"><div><span class="dashboard-kicker">YOUR RULES</span><h3>Active alerts</h3></div></div><div id="alertsList" class="dashboard-table-host"></div></section>
+            <section class="dashboard-card notification-card"><div class="dashboard-card-heading"><div><span class="dashboard-kicker">NOTIFICATION CENTRE</span><h3>Recent notifications</h3></div><button class="plain-link" id="clearNotifications" type="button">Clear all</button></div><div id="notificationsList" class="notification-list"></div></section>
+          </section>
+
+          <section class="dashboard-panel hidden" data-dashboard-panel="activity">
+            <div class="dashboard-page-heading"><div><span class="dashboard-kicker">YOUR LOCAL RECORD</span><h2>Transaction history</h2><p>A history of demo buys and sells recorded in this browser.</p></div></div>
+            <section class="dashboard-card"><div class="dashboard-card-heading"><div><span class="dashboard-kicker">ALL ACTIVITY</span><h3>Transactions</h3></div></div><div id="activityTable" class="dashboard-table-host"></div></section>
+          </section>
+
+          <section class="dashboard-panel hidden" data-dashboard-panel="settings">
+            <div class="dashboard-page-heading"><div><span class="dashboard-kicker">YOUR DETAILS, YOUR CHOICE</span><h2>Account settings</h2><p>Manage your local demo profile and preferences.</p></div></div>
+            <div class="settings-grid">
+              <section class="dashboard-card"><div class="dashboard-card-heading"><div><span class="dashboard-kicker">PROFILE</span><h3>Personal details</h3></div></div><form class="settings-form" id="profileForm"><label>Display name<input id="profileName" type="text" maxlength="60" required></label><label>Email address<input id="profileEmail" type="email" disabled></label><button class="button button-primary" type="submit">Save profile</button></form></section>
+              <section class="dashboard-card"><div class="dashboard-card-heading"><div><span class="dashboard-kicker">SECURITY</span><h3>Change password</h3></div></div><form class="settings-form" id="passwordForm"><label>Current password<input id="currentPassword" type="password" autocomplete="current-password" required></label><label>New password<input id="newPassword" type="password" minlength="8" autocomplete="new-password" required></label><button class="button button-outline" type="submit">Update password</button></form></section>
+            </div>
+            <p class="local-demo-notice settings-notice"><span aria-hidden="true">✦</span><span>Local browser demo only. A production account needs a secure backend, verified email, and server-side session management.</span></p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="#" data-page="home" aria-label="Prionty Crypto home"><svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true"><path d="M10 35V9h14a8 8 0 0 1 0 16H10" fill="none" stroke="#A78BFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><path d="m24 25 10 10" fill="none" stroke="#8B5CF6" stroke-width="4" stroke-linecap="round"></path><circle cx="34" cy="10" r="3" fill="#D8CCFF"></circle></svg><span class="brand-wordmark">Prionty <b>Crypto</b></span></a>
+        <p>A calmer way to navigate a fast-moving market.</p>
+      </div>
+      <div class="footer-column"><span>EXPLORE</span><a href="#markets">Markets</a><a href="#about">Crypto, explained</a><a href="#features">Why Prionty</a></div>
+      <div class="footer-column"><span>THE DETAILS</span><a href="https://www.coingecko.com/" target="_blank" rel="noopener noreferrer">Data source ↗</a><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer">CoinGecko API ↗</a><a href="#contact">Contact</a></div>
+      <div class="footer-note"><span>IMPORTANT TO KNOW</span><p>Prionty Crypto is for educational and informational purposes only. Nothing here is financial advice or a recommendation to buy or sell any asset. Cryptocurrency is volatile and involves risk.</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> PRIONTY CRYPTO. STAY CURIOUS.</span><span>MARKET DATA BY <a href="https://www.coingecko.com/" target="_blank" rel="noopener noreferrer">COINGECKO</a></span><a class="back-to-top" href="#" aria-label="Back to top">BACK TO TOP ↑</a></div>
+  </footer>
+  <div class="toast-container" id="toastContainer" role="status" aria-live="polite"></div>
+</body>
+</html>
